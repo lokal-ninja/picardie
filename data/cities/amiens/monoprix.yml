@@ -1,11 +1,12 @@
 id: 3105461585
 type: node
-latitude: 49.89247
-longitude: 2.29933
+latitude: 49.89249
+longitude: 2.29935
 postcode: "80000"
 city: Amiens
 street: Rue des Trois Cailloux
 housenumber: "18"
 phone: ""
-opening_hours: Mo-Sa 07:00-22:00; Su 08:00-20:00
+opening_hours: Mo-Sa 07:00-22:00; Su 08:00-20:00; 2026 Dec 24 07:00-20:00; 2026 Dec
+    25 10:00-20:00; 2026 Dec 31 07:00-21:00; 2027 Jan 01 10:00-20:00
 website: ""

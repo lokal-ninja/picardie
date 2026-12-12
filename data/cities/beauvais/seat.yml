@@ -7,5 +7,6 @@ city: Beauvais
 street: Tillé Fr
 housenumber: "170"
 phone: ""
-opening_hours: Mo-Fr 08:00-12:00,14:00-19:00; Sa 09:00-12:00,14:00-18:00
+opening_hours: Mo-Fr 08:00-12:00,14:00-19:00; Sa 09:00-12:00,14:00-18:00; 2026 Dec
+    24,2026 Dec 31 09:00-12:00; 2026 Dec 25 off; 2026 Dec 26 09:00-12:00,14:00-18:00
 website: ""
